@@ -21,6 +21,6 @@ The important point is that custom development is expensive because engineering 
 
 Perhaps the most surprising number is the first one.
 
-People are often willing to spend tens of thousands of dollars building something, but reluctant to spend a few hundred dollars determining whether it is a good idea in the first place. In practice, the investigation phase is often the highest-return investment in the entire project.
+People are often willing to spend tens of thousands of dollars building something, but reluctant to spend a few hundred dollars determining whether it is a good idea in the first place. Sometimes you won't split off that first project to investigate. But in practice, the investigation phase is often the highest-return investment in the entire project. 
 
 The cheapest mistake is the one discovered before the first prototype is built.

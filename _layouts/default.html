@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="{{ site.lang | default: 'en' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c1119">
+  {% seo %}
+  <link rel="icon" href="{{ '/favicon.ico' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}">
+  {% if jekyll.environment == 'production' %}{% include head-custom.html %}{% endif %}
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="topbar">
+    <div class="frame topbar-inner">
+      <a class="brand" href="{{ '/' | relative_url }}"{% if page.portfolio_home %} aria-current="page"{% endif %}>
+        <span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M3 17h6l3-7 5 13 4-9 2 3h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span>atkin<span class="brand-suffix">.engineer</span></span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="{{ '/projects.html' | relative_url }}"{% if page.url == '/projects.html' or page.url contains '/Projects/' %} aria-current="{% if page.url == '/projects.html' %}page{% else %}true{% endif %}"{% endif %}>Projects</a>
+        <a href="{{ '/blog.html' | relative_url }}"{% if page.url == '/blog.html' or page.url contains '/Blog/' %} aria-current="{% if page.url == '/blog.html' %}page{% else %}true{% endif %}"{% endif %}>Blog</a>
+        <a href="{{ '/resume_page.html' | relative_url }}"{% if page.url == '/resume_page.html' %} aria-current="page"{% endif %}>Work With Me</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content" tabindex="-1">
+    {% if page.portfolio_home %}
+    <section class="hero frame" aria-labelledby="home-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="indicator" aria-hidden="true"></span> Engineering portfolio</p>
+        <h1 id="home-title">Devin Atkin</h1>
+        <p class="hero-focus">CMOS image sensors,<br class="desktop-break"> embedded systems &amp; test.</p>
+        <p class="hero-credential">Electrical Engineering PhD Candidate · Engineer-in-Training</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="{{ '/projects.html' | relative_url }}">Explore projects <svg class="link-arrow" aria-hidden="true" viewBox="0 0 16 16" fill="none" width="14" height="14"><path d="M4 12l8-8M5 4h7v7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <a class="button button-secondary" href="{{ '/resume_page.html' | relative_url }}">Work with me</a>
+        </div>
+      </div>
+      {% include signal-panel.html %}
+    </section>
+    {% else %}
+    <header class="page-intro frame">
+      <p class="eyebrow"><span class="indicator" aria-hidden="true"></span> Devin Atkin / Portfolio</p>
+      <h1>{{ page.title | default: site.title | escape }}</h1>
+    </header>
+    {% endif %}
+
+    <div class="frame">
+      <article class="prose{% if page.portfolio_home %} prose-home{% endif %}">
+        {{ content }}
+      </article>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="frame footer-inner">
+      <span>Devin Atkin <span class="footer-detail">/ Engineering portfolio</span></span>
+      <div class="footer-links"><a href="https://github.com/devinatkin">GitHub profile</a><a href="https://github.com/devinatkin/AtkinEngineer">Site source</a></div>
+    </div>
+  </footer>
+</body>
+</html>

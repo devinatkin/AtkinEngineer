@@ -1,8 +1,7 @@
 ---
 layout: default
+title: Blog
 ---
-[Work With Me](resume_page.md) [Projects](projects.md), [Blog](blog.md)
-
 Bloggy things I've written. Writing quality is not guaranteed as I aim to update these over time to add more details and the like.
 # What Exactly am I Working on in the Moment
 - [January 9th 2026](Blog\dated\january2026\january9_2026)  

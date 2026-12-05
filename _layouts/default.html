@@ -6,7 +6,8 @@
   <meta name="theme-color" content="#0c1119">
   {% seo %}
   <link rel="icon" href="{{ '/favicon.ico' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}?v=scope-2">
+  {% if page.portfolio_home %}<script defer src="{{ '/assets/js/scope.js' | relative_url }}"></script>{% endif %}
   {% if jekyll.environment == 'production' %}{% include head-custom.html %}{% endif %}
 </head>
 <body>
@@ -40,15 +41,17 @@
       </div>
       {% include signal-panel.html %}
     </section>
+    {% include portfolio-index.html %}
     {% else %}
     <header class="page-intro frame">
       <p class="eyebrow"><span class="indicator" aria-hidden="true"></span> Devin Atkin / Portfolio</p>
       <h1>{{ page.title | default: site.title | escape }}</h1>
+      {% if page.dek %}<p class="page-dek">{{ page.dek | escape }}</p>{% endif %}
     </header>
     {% endif %}
 
     <div class="frame">
-      <article class="prose{% if page.portfolio_home %} prose-home{% endif %}">
+      <article class="prose{% if page.portfolio_home %} prose-home{% endif %}{% if page.wide %} prose-wide{% endif %}">
         {{ content }}
       </article>
     </div>

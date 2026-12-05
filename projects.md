@@ -1,8 +1,7 @@
 ---
 layout: default
+title: Projects
 ---
-[Work With Me](resume_page.md), [Projects](projects.md), [Blog](blog.md)
-
 # A list of projects I've undertaken. 
 Additional projects are being documented and will be added.
 

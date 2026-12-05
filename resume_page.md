@@ -2,8 +2,6 @@
 layout: default
 title: Work With Me
 ---
-[Projects](projects.md), [Blog](blog.md)
-
 I’m an Electrical Engineering PhD candidate specialising in hardware-heavy engineering:
 embedded systems, FPGA development, PCB design, and test/validation.
 My work tends to sit in the gap between “it compiles” and “it survives reality”.

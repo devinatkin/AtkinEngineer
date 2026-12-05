@@ -1,9 +1,8 @@
 ---
 layout: default
+title: SOAP
 ---
-[Work With Me](..\..\resume), [Projects](..\..\projects), [Blog](..\..\blog)
-
-# April 11th 2026 (Initial Creation)
+## April 11, 2026: Initial release
 
 Checkout my project SOAP here: [https://soap.atkin.engineer](https://soap.atkin.engineer). 
 The idea of the project is to try and simplify the process of creating estimates for small scale distribution projects by making a user interface which can create rough construction drawings without any specialized knowledge. The export functionality is intended to be customized for a given service group so that this initial design setup can be integrated with later automations to minimize the amount of work required. 
